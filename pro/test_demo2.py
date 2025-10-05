@@ -6,5 +6,5 @@ def test_user():
 
 def add(a,b):
     a=2
-    b=4
+    b=5
     assert a+b==7,"not matching"

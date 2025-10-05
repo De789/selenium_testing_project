@@ -1,0 +1,5 @@
+ipykernel
+requests
+django
+beautifulsoup4
+behave
